@@ -2,7 +2,7 @@
    EDIT DI SINI: isi surat & nama kamu
    ========================================================= */
 const CONFIG = {
-  from: "[Namamu]",
+  from: "[Shyavana]",
   paragraphs: [
     "Hai Mutiara 👋 Makasih ya udah mau buka halaman ini. Aku tau kamu lagi badmood, dan sebagian besar itu gara-gara aku.",
     "Aku salah, dan aku nggak mau bikin alasan. Bikin kamu kesel itu bukan hal yang pernah aku mau.",
