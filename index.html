@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maaf ya, Mutiara 🥺</title>
+<meta name="theme-color" content="#FFE3EE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="floaters" aria-hidden="true"></div>
+
+<main>
+  <p class="tag">Surat kecil untuk Mutiara · Teknologi Pendidikan UPI</p>
+
+  <!-- TAHAP 1: pijit si Mochi -->
+  <section id="stage" class="stage">
+    <div class="bubble" id="bubble" role="status" aria-live="polite">Hai Mutiara… aku punya sesuatu 🥺<br>Pijit aku dulu dong!</div>
+
+    <button class="mochi" id="mochi" aria-label="Pijit Mochi">
+      <svg viewBox="0 0 200 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <ellipse cx="100" cy="176" rx="62" ry="8" fill="#E7A9C0" opacity=".45"/>
+        <path class="body" d="M100 18C148 18 182 52 182 100c0 44-36 72-82 72S18 144 18 100C18 52 52 18 100 18Z" fill="#FFC8DD"/>
+        <path d="M54 40c14-12 34-18 52-17" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".7"/>
+        <circle cx="46" cy="112" r="13" fill="#FF9FBF" opacity=".75"/>
+        <circle cx="154" cy="112" r="13" fill="#FF9FBF" opacity=".75"/>
+        <!-- mata sedih -->
+        <g class="eyes-sad">
+          <ellipse cx="68" cy="96" rx="10" ry="12" fill="#4A2335"/>
+          <ellipse cx="132" cy="96" rx="10" ry="12" fill="#4A2335"/>
+          <circle cx="65" cy="91" r="4" fill="#fff"/><circle cx="129" cy="91" r="4" fill="#fff"/>
+          <path class="tear" d="M62 112c-5 8-5 14 0 15s6-7 0-15Z" fill="#9AD8F5"/>
+        </g>
+        <!-- mata senang -->
+        <g class="eyes-happy">
+          <path d="M56 100q12-18 24 0" stroke="#4A2335" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <path d="M120 100q12-18 24 0" stroke="#4A2335" stroke-width="6" stroke-linecap="round" fill="none"/>
+        </g>
+        <path class="mouth-sad" d="M88 130q12-9 24 0" stroke="#4A2335" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path class="mouth-happy" d="M86 122q14 20 28 0Z" fill="#B83B6B" stroke="#4A2335" stroke-width="4" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <div class="hearts" id="hearts" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="hint" id="hint">Pijit Mochi 3x ya</p>
+  </section>
+
+  <!-- TAHAP 2: surat -->
+  <section id="letter" class="letter" hidden>
+    <div class="paper">
+      <div class="stamp" aria-hidden="true">💌</div>
+      <h1>Maaf ya, Mutiara</h1>
+      <figure class="polaroid" id="polaroid">
+        <img src="assets/foto.jpg" alt="Foto Mutiara" onerror="document.getElementById('polaroid').remove()">
+        <figcaption>buat kamu yang lagi manyun 🥺</figcaption>
+      </figure>
+      <div id="letterBody" class="body-text"></div>
+      <p class="sign" id="sign"></p>
+
+      <div class="controls">
+        <button class="btn soft" id="playBtn">🔊 Bacain suratnya</button>
+        <button class="btn ghost" id="stopBtn" hidden>⏹ Stop</button>
+      </div>
+      <p class="note" id="ttsNote" hidden>Browser kamu belum mendukung suara. Surat tetap bisa dibaca ya 💗</p>
+    </div>
+
+    <div class="answer" id="answer">
+      <p>Jadi… gimana, Mutiara?</p>
+      <div class="answer-btns">
+        <button class="btn yes" id="yesBtn">Iya, dimaafin 💖</button>
+        <button class="btn no" id="noBtn">Masih ngambek 😤</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
